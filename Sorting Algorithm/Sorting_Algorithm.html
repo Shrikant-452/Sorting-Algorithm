@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorting & Searching Algorithm Visualizer</title>
+    <link rel="stylesheet" href="Sorting_Algorithm.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Sorting & Searching Algorithm Visualizer</h1>
+      <div class="input-section">
+        <label for="arrayInput">Enter Array Values (comma-separated): </label>
+        <input type="text" id="arrayInput" placeholder="e.g., 10, 20, 5, 30" />
+        <button onclick="generateArrayFromInput()">Generate Array</button>
+      </div>
+      <div class="array-container" id="array-container"></div>
+
+      <div class="buttons">
+        <button onclick="startBubbleSort()">Start Bubble Sort</button>
+        <button onclick="startSelectionSort()">Start Selection Sort</button>
+        <button onclick="startInsertionSort()">Start Insertion Sort</button>
+        <button onclick="startMergeSort()">Start Merge Sort</button>
+      </div>
+
+      <div class="search-buttons">
+        <button onclick="startLinearSearch()">Start Linear Search</button>
+        <button onclick="startBinarySearch()">Start Binary Search</button>
+        <button onclick="startExponentialSearch()">Start Exponential Search</button>
+        <button onclick="startTernarySearch()">Start Ternary Search</button>
+      </div>
+    </div>
+
+    <script src="Sorting_Algorithm.js"></script>
+  </body>
+</html>
